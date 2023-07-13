@@ -50,7 +50,7 @@
 # 🎨 디자인
 - [디자인](https://www.figma.com/file/BjdWJV1mbLQz2jUqS1bLuo/%EB%94%94%EC%9E%90%EC%9D%B8?type=design&node-id=0-1&mode=design&t=AuC9PrpQpYJCnGTe-0)
 - [와이어 프레임](https://www.figma.com/file/GWAQG7270OqJXbTKArUjCH/%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?type=whiteboard&t=AuC9PrpQpYJCnGTe-0)
-# 🛠 업데이트 내역
+# 🛠 릴리즈 노트
 ### 프론트엔드
 - [0.1.0](https://github.com/linkarchive/Front-End/wiki/0.1.0)
 - [0.1.1](https://github.com/linkarchive/Front-End/wiki/0.1.1)
