@@ -1,5 +1,14 @@
 # 🏠 Home
+- [프로젝트 정책]
+- [API 명세서]
+- [기술 스택]
+- [CI/CD Flow]
+
 # 👨🏻‍💻 팀 규칙
+- [브랜치 전략]
+- [컨벤션]
+- [디렉토리 구조]
+
 # ⭐ 애자일
 ### 스크럼
 - [2023-07-04](https://github.com/linkarchive/Front-End/wiki/2023%E2%80%9007%E2%80%9004-%EC%8A%A4%ED%81%AC%EB%9F%BC)
@@ -35,9 +44,9 @@
 - [2023-06-08](https://github.com/linkarchive/Front-End/wiki/2023%E2%80%9006%E2%80%9008-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 - [2023-06-26](https://github.com/linkarchive/Front-End/wiki/2023%E2%80%9006%E2%80%9026-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 
-# ⚙️ 인프라
-- 추가예정
 # 🎨 디자인
 - [디자인](https://www.figma.com/file/BjdWJV1mbLQz2jUqS1bLuo/%EB%94%94%EC%9E%90%EC%9D%B8?type=design&node-id=0-1&mode=design&t=AuC9PrpQpYJCnGTe-0)
 - [와이어 프레임](https://www.figma.com/file/GWAQG7270OqJXbTKArUjCH/%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?type=whiteboard&t=AuC9PrpQpYJCnGTe-0)
 # 🛠 업데이트 내역
+### 프론트엔드
+- 
