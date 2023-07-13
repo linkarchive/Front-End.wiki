@@ -2,7 +2,12 @@
 # 👨🏻‍💻 팀 규칙
 # ⭐ 애자일
 ### 스크럼
-- [2023-07-04](https://github.com/linkarchive/Front-End/wiki/07.04-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2023-07-04](https://github.com/linkarchive/Front-End/wiki/2023%E2%80%9007%E2%80%9004-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2023-07-05](https://github.com/linkarchive/Front-End/wiki/2023%E2%80%9007%E2%80%9005-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2023-07-06](https://github.com/linkarchive/Front-End/wiki/2023%E2%80%9007%E2%80%9006-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2023-07-07](https://github.com/linkarchive/Front-End/wiki/2023%E2%80%9007%E2%80%9007-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2023-07-10](https://github.com/linkarchive/Front-End/wiki/2023%E2%80%9007%E2%80%9010-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2023-07-12](https://github.com/linkarchive/Front-End/wiki/2023%E2%80%9007%E2%80%9012-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 ### 회고록
 ### 회의록
 # ⚙️ 인프라
