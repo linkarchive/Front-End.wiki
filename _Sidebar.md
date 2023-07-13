@@ -6,8 +6,10 @@
 
 # 👨🏻‍💻 팀 규칙
 - [브랜치 전략]
-- [컨벤션]
-- [디렉토리 구조]
+- [PR 컨벤션](https://github.com/linkarchive/Front-End/wiki/PR-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [React-query 컨벤션](https://github.com/linkarchive/Front-End/wiki/react-query-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [CSS 컨벤션](https://github.com/linkarchive/Front-End/wiki/css-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [Issue 컨벤션](https://github.com/linkarchive/Front-End/wiki/Issue-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 # ⭐ 애자일
 ### 스크럼
