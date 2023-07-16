@@ -20,6 +20,8 @@
 - [2023-07-07](https://github.com/linkarchive/Front-End/wiki/2023%E2%80%9007%E2%80%9007-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [2023-07-10](https://github.com/linkarchive/Front-End/wiki/2023%E2%80%9007%E2%80%9010-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [2023-07-12](https://github.com/linkarchive/Front-End/wiki/2023%E2%80%9007%E2%80%9012-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2023-07-13](https://github.com/linkarchive/Front-End/wiki/2023%E2%80%9007%E2%80%9013-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2023-07-14](https://github.com/linkarchive/Front-End/wiki/2023%E2%80%9007%E2%80%9014-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ### 회의록
 - [2023-04-19](https://github.com/linkarchive/Front-End/wiki/2023%E2%80%9004%E2%80%9019-%ED%9A%8C%EC%9D%98%EB%A1%9D)
