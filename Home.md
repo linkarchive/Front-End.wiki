@@ -105,6 +105,3 @@
     </tr>
   </table>
   
-  
-  ---
-자세한 정보는 [WIKI](https://github.com/linkarchive/Front-End/wiki)에서 볼 수 있어요📝
