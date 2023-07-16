@@ -1,5 +1,5 @@
-<h2>🧑‍💻 팀원 소개</h2>
-  <table>
+<h2 align="center">🧑‍💻 팀원 소개</h2>
+  <table align="center">
     <tr>
       <td align="center"><img src="https://github.com/taegyun1995.png" width="160"></td>
       <td align="center"><img src="https://github.com/1yoouoo.png" width="160"></td>
